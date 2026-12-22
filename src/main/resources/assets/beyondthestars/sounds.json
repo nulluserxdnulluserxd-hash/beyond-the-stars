@@ -1,0 +1,66 @@
+{
+  "rocket_ignition": {
+    "sounds": [
+      {
+        "name": "beyondthestars:rocket_ignition",
+        "volume": 0.9
+      }
+    ]
+  },
+  "rocket_launch": {
+    "sounds": [
+      {
+        "name": "beyondthestars:rocket_launch",
+        "volume": 0.9
+      }
+    ]
+  },
+  "oxygen_breathe": {
+    "sounds": [
+      {
+        "name": "beyondthestars:oxygen_breathe",
+        "volume": 0.9
+      }
+    ]
+  },
+  "machine_hum": {
+    "sounds": [
+      {
+        "name": "beyondthestars:machine_hum",
+        "volume": 0.5
+      }
+    ]
+  },
+  "moon_wind": {
+    "sounds": [
+      {
+        "name": "beyondthestars:moon_wind",
+        "volume": 0.6
+      }
+    ]
+  },
+  "mars_dust_storm": {
+    "sounds": [
+      {
+        "name": "beyondthestars:mars_dust_storm",
+        "volume": 0.7
+      }
+    ]
+  },
+  "europa_underwater": {
+    "sounds": [
+      {
+        "name": "beyondthestars:europa_underwater",
+        "volume": 0.6
+      }
+    ]
+  },
+  "alien_chirp": {
+    "sounds": [
+      {
+        "name": "beyondthestars:alien_chirp",
+        "volume": 0.8
+      }
+    ]
+  }
+}
