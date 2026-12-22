@@ -1,0 +1,16 @@
+{
+  "display": {
+    "icon": {"id": "beyondthestars:planet_scanner"},
+    "title": {"translate": "advancements.beyondthestars.root.title"},
+    "description": {"translate": "advancements.beyondthestars.root.description"},
+    "background": "beyondthestars:textures/block/moon_stone.png",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "beyondthestars:titanium_ore",
+    "beyondthestars:deepslate_titanium_ore",
+    "beyondthestars:uranium_ore",
+    "beyondthestars:vulcanis_aetherium_ore",
+    "beyondthestars:meteoric_iron_ore",
+    "beyondthestars:steel_hull",
+    "beyondthestars:reinforced_hull"
+  ]
+}
